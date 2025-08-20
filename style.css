@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f1f1f1;
+    color:rgba(0, 0, 0, 0.219);
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #afffb3;
+    color: #000000;
+    padding: 50px 10px;
+}
+.header h1 {
+    font-size: 2.5em;
+    margin-bottom: 3px;
+}
+
+.header .intro {
+    font-size: 1.1em;
+    max-width: 800px;
+}
+
+.main-content {
+    max-width: 690px;
+    margin: 90px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 2em;
+    color: #000000;
+    border-bottom: 3px solid #ffffff;
+    padding-bottom: 0px;
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+
+.accordion-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px color(black);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.accordion-item {
+    border-bottom: 2px solid #d7fceb;
+}
+
+.accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-header {
+    background-color: #fff;
+    color: #000000;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: background-color 0.2s ease;
+    font-size: 1.1em;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-header:hover {
+    background-color: #defcd8;
+}
+
+.accordion-item summary::after {
+    content: '+';
+    font-size: 1.5em;
+    color: #000000c4;
+    transition: transform 0.2s ease;
+}
+
+.accordion-item[open] summary::after {
+    content: '-';
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    padding: 0 18px;
+    color: #000000;
+    padding: 18px;
+}
+
+.accordion-content code {
+    color: #000000;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.example-code {
+    color: #000000;
+    border-left: 4px solid #6cf58367;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+.tip {
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+}
+
+.js-section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.loading-area {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+    color: #000000;
+    color: #000000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.footer p {
+    font-size: 0.9em;
+}
+
+.header-javascript {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+.div-imagem img {
+    width: 100px;
+}

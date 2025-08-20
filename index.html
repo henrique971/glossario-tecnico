@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Glossário Técnico</title>
+ <link rel="shortcut icon" href="download.jpg" type="image/x-icon">
+<body>
+
+    <header class="header">
+        <h1>Glossário Técnico: HTML ,CSS e javaScript</h1>
+        <p class="intro">
+            Este é um glossário técnico de consulta e apoio aos estudos, contendo termos essenciais de HTML e CSS.
+            Explore cada item para entender a função de cada tag e propriedade.
+        </p>
+        
+    </header>
+
+    <main class="main-content">
+        <section class="glossary-section">
+            <h2 class="section-title">Tags HTML</h2>
+            <div class="accordion-container">
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;figure&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;figure&gt;</code> representa conteúdo autossuficiente, como imagens, diagramas, fotos ou trechos de código. Geralmente, vem acompanhada da tag <code>&lt;figcaption&gt;</code> para adicionar uma legenda.</p>
+                        <p class="example-code"><code>&lt;figure&gt;&lt;img src="img.jpg" alt="Descrição"&gt;&lt;figcaption&gt;Legenda&lt;/figcaption&gt;&lt;/figure&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;main&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;main&gt;</code> representa o conteúdo principal de uma página. Deve haver apenas uma tag <code>&lt;main&gt;</code> por documento, e ela não deve conter cabeçalhos, rodapés ou barras laterais.</p>
+                        <p class="example-code"><code>&lt;main&gt;&lt;article&gt;...&lt;/article&gt;&lt;/main&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;aside&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;aside&gt;</code> é usada para conteúdo secundário, como barras laterais, que é relacionado ao conteúdo principal, mas pode ser removido sem prejudicar o entendimento.</p>
+                        <p class="example-code"><code>&lt;aside&gt;&lt;h3&gt;Conteúdo Relacionado&lt;/h3&gt;&lt;/aside&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;label&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;label&gt;</code> é usada para associar um texto a um controle de formulário, como um <code>&lt;input&gt;</code>. Isso melhora a acessibilidade, pois clicar no texto da legenda ativa o campo do formulário.</p>
+                        <p class="example-code"><code>&lt;label for="nome"&gt;Nome:&lt;/label&gt;&lt;input type="text" id="nome"&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;picture&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;picture&gt;</code> permite definir múltiplas versões de uma imagem para diferentes tamanhos de tela. O navegador escolhe a imagem mais adequada, otimizando o carregamento da página.</p>
+                        <p class="example-code"><code>&lt;picture&gt;&lt;source srcset="img_large.jpg" media="(min-width: 650px)"&gt;&lt;img src="img_small.jpg"&gt;&lt;/picture&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;audio&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;audio&gt;</code> é usada para incorporar conteúdo de áudio em um documento, oferecendo controles de reprodução, pausa e volume para o usuário.</p>
+                        <p class="example-code"><code>&lt;audio controls&gt;&lt;source src="audio.mp3" type="audio/mpeg"&gt;&lt;/audio&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;video&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;video&gt;</code> incorpora conteúdo de vídeo, permitindo a reprodução de mídias diretamente na página sem a necessidade de plugins externos.</p>
+                        <p class="example-code"><code>&lt;video controls&gt;&lt;source src="video.mp4" type="video/mp4"&gt;&lt;/video&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;template&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;template&gt;</code> é usada para armazenar conteúdo HTML que não será renderizado imediatamente, mas que pode ser clonado e inserido na página dinamicamente via JavaScript.</p>
+                        <p class="example-code"><code>&lt;template id="meu-template"&gt;&lt;li&gt;Item de lista&lt;/li&gt;&lt;/template&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;dialog&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;dialog&gt;</code> representa uma caixa de diálogo ou um componente interativo que pode ser aberto e fechado, como uma janela pop-up ou um modal.</p>
+                        <p class="example-code"><code>&lt;dialog open&gt;Olá, eu sou um diálogo.&lt;/dialog&gt;</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a tag &lt;svg&gt; ?</summary>
+                    <div class="accordion-content">
+                        <p>A tag <code>&lt;svg&gt;</code> (Scalable Vector Graphics) é usada para definir gráficos vetoriais. Diferente de imagens bitmap, os SVGs são escaláveis e não perdem qualidade ao serem redimensionados.</p>
+                        <p class="example-code"><code>&lt;svg width="100" height="100"&gt;&lt;circle cx="50" cy="50" r="40" stroke="black" /&gt;&lt;/svg&gt;</code></p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="glossary-section">
+            <h2 class="section-title">Propriedades CSS</h2>
+            <div class="accordion-container">
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'flexbox' ?</summary>
+                    <div class="accordion-content">
+                        <p>O <b>Flexbox</b> é um módulo de layout unidimensional do CSS que permite organizar, alinhar e distribuir o espaço entre os elementos em um contêiner. É perfeito para criar layouts responsivos.</p>
+                        <p class="example-code"><code>.container { display: flex; justify-content: center; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'grid' ?</summary>
+                    <div class="accordion-content">
+                        <p>O <b>CSS Grid</b> é um sistema de layout bidimensional que permite organizar elementos em linhas e colunas. É uma ferramenta poderosa para criar estruturas de páginas complexas de forma simples.</p>
+                        <p class="example-code"><code>.container { display: grid; grid-template-columns: 1fr 1fr; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'transition' ?</summary>
+                    <div class="accordion-content">
+                        <p>A propriedade <code>transition</code> adiciona um efeito de transição suave em uma propriedade CSS quando ela muda. Por exemplo, pode-se fazer a cor ou o tamanho de um elemento mudarem de forma gradual em vez de instantânea.</p>
+                        <p class="example-code"><code>button { transition: background-color 0.3s ease; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'transform' ?</summary>
+                    <div class="accordion-content">
+                        <p>A propriedade <code>transform</code> aplica transformações 2D ou 3D a um elemento, como mover (<code>translate</code>), girar (<code>rotate</code>), redimensionar (<code>scale</code>) ou inclinar (<code>skew</code>).</p>
+                        <p class="example-code"><code>.box:hover { transform: scale(1.1) rotate(5deg); }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'z-index' ?</summary>
+                    <div class="accordion-content">
+                        <p>A propriedade <code>z-index</code> define a ordem de empilhamento de elementos posicionados. Elementos com um <code>z-index</code> maior são exibidos na frente de elementos com um <code>z-index</code> menor.</p>
+                        <p class="example-code"><code>.popup { position: fixed; z-index: 100; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'pseudo-classe' ?</summary>
+                    <div class="accordion-content">
+                        <p>Uma <b>pseudo-classe</b> é uma palavra-chave adicionada a um seletor para especificar um estado especial de um elemento. Exemplos comuns incluem <code>:hover</code> (quando o mouse passa sobre o elemento) e <code>:focus</code> (quando o elemento é selecionado).</p>
+                        <p class="example-code"><code>a:hover { color: #f00; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'pseudo-elemento' ?</summary>
+                    <div class="accordion-content">
+                        <p>Um <b>pseudo-elemento</b> é usado para estilizar uma parte específica de um elemento. Por exemplo, <code>::before</code> e <code>::after</code> são usados para inserir conteúdo antes ou depois do conteúdo real de um elemento, e <code>::first-line</code> estiliza a primeira linha do texto.</p>
+                        <p class="example-code"><code>p::first-line { font-weight: bold; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'box-shadow' ?</summary>
+                    <div class="accordion-content">
+                        <p>A propriedade <code>box-shadow</code> adiciona uma ou mais sombras a um elemento. Você pode definir a cor, o desfoque, o espalhamento e o deslocamento da sombra, criando um efeito de profundidade.</p>
+                        <p class="example-code"><code>div { box-shadow: 5px 5px 10px #888; }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'background-image' ?</summary>
+                    <div class="accordion-content">
+                        <p>A propriedade <code>background-image</code> define uma ou mais imagens de fundo para um elemento. É comum usá-la em combinação com outras propriedades como <code>background-repeat</code> e <code>background-size</code>.</p>
+                        <p class="example-code"><code>body { background-image: url('bg.jpg'); }</code></p>
+                    </div>
+                </details>
+                <details class="accordion-item">
+                    <summary class="accordion-header">O que é a propriedade 'position' ?</summary>
+                    <div class="accordion-content">
+                        <p>A propriedade <code>position</code> define como um elemento é posicionado na página. Valores comuns são <code>static</code> (padrão), <code>relative</code>, <code>absolute</code>, <code>fixed</code> e <code>sticky</code>. Essa propriedade é fundamental para o layout da página.</p>
+                        <p class="example-code"><code>.menu { position: fixed; top: 0; }</code></p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <h3 class="section-title">Tags javaScript</h3>
+        <p>Em desenvolvimento</p>
+        <div class="div-imagem">
+            <img src="carregamento.gif" style="margin: auto;">
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Site desenvolvido por Henrique da Silva Correia, com fins educativos. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
